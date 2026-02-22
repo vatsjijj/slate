@@ -85,15 +85,16 @@ screens:
             - Fedora Media Writer: org.fedoraproject.MediaWriter
             - Flatseal (Permission Manager): com.github.tchx84.Flatseal
             - Font Downloader: org.gustavoperedo.FontDownloader
-            - Mozilla Firefox: org.mozilla.firefox
+            - Librewolf: io.gitlab.librewolf-community
         Web Browsers:
-          description: Additional browsers to complement or replace Firefox.
+          description: Additional browsers to complement or replace Librewolf.
           default: false
           packages:
             - Brave: com.brave.Browser
             - GNOME Web: org.gnome.Epiphany
             - Google Chrome: com.google.Chrome
             - Microsoft Edge: com.microsoft.Edge
+            - Mozilla Firefox: org.mozilla.firefox
             - Opera: com.opera.Opera
         Gaming:
           description: Gaming applications and utilities.
